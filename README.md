@@ -8,4 +8,4 @@ Rachael & Jesse's wedding website, served by GitHub Pages at https://www.jessean
 - `assets/stay.css`, `assets/stay.js`: Stay & Play map and places list (edit the `PLACES` array in `stay.js` to add or change spots)
 - Root `*.html` and `p/*.html`: redirects from the old Notion URLs
 
-The older standalone sites, things-to-do.jesseandrach2027.com (jessegorin/wedding-website2) and registry.jesseandrach2027.com (jessegorin/wedding-website), are superseded by `/stay-and-play/` and `/registry/`.
+The old subdomains things-to-do. and registry.jesseandrach2027.com are Cloudflare redirects to `/stay-and-play/` and `/registry/`; their repos (jessegorin/wedding-website2, jessegorin/wedding-website) are archived.
