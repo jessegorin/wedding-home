@@ -148,7 +148,7 @@ img { display: block; max-width: 100%; }
   padding: 72px var(--gutter) 88px;
   background:
     linear-gradient(180deg, rgba(7, 18, 38, 0.55) 0%, rgba(7, 18, 38, 0.62) 55%, var(--navy-deep) 100%),
-    url("images/hero.jpg") center 60% / cover no-repeat;
+    url("/images/hero.jpg") center 60% / cover no-repeat;
 }
 
 .hero-inner { max-width: 820px; }
