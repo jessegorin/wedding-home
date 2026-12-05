@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#071226" />
+  <title>Stay &amp; Play — Rachael &amp; Jesse • October 16, 2027</title>
+  <meta name="description" content="Humphreys Half Moon Inn room block, San Diego travel tips, and Rachael & Jesse's favorite local food, drinks, beaches and things to do." />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="/assets/stay.css" />
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main">
+    <div class="nav-inner">
+      <a class="brand" href="/">R &amp; J • 10.16.27</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/about-us/">About Us</a></li>
+        <li><a href="/schedule-of-events/">Schedule</a></li>
+        <li><a href="/our-people/">Our People</a></li>
+        <li><a href="/stay-and-play/" aria-current="page">Stay &amp; Play</a></li>
+        <li><a href="/what-to-wear/">What to Wear</a></li>
+        <li><a href="/registry/">Registry</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero" style="background-image: url('/images/hero.jpg'); background-position: center 60%">
+      <div class="page-emoji" aria-hidden="true">✈️</div>
+      <span class="tag">Rachael &amp; Jesse • 10.16.27</span>
+      <h1>Venue, Hotel &amp; Local Favorites</h1>
+      <p class="lede">Everything you need for our wedding weekend at Humphreys Half Moon Inn—from our room block discount and airport tips to our personal list of San Diego’s best burritos, burgers, beaches, and bayside spots.</p>
+  </header>
+
+  <main class="container">
+    <div class="page-body wide stay">
+      <section class="venue-grid">
+        <div class="card">
+          <div class="section-kicker">Ceremony, Reception &amp; Room Block</div>
+          <h2>Humphreys Half Moon Inn</h2>
+          <div class="address-line">2303 Shelter Island Dr, San Diego, CA 92106 • (619) 224-3411</div>
+          <p>
+            All wedding festivities take place right on the water at Humphreys Half Moon Inn on Shelter Island.
+            Guests are welcome to stay onsite with us—just book early, as the courtesy block closes once the hotel reaches 85% occupancy.
+          </p>
+
+          <div class="discount-banner">
+            <strong>Mammen / Gorin Wedding Courtesy Discount</strong>
+            <span>• <strong>15% Off</strong> Friday &amp; Saturday ("Best Flexible Rate")</span>
+            <span>• <strong>25% Off</strong> Sunday – Thursday (honored 2 days pre &amp; post wedding, based on availability)</span>
+            <span>• Valid on View Rooms &amp; Suites until the hotel reaches 85% occupancy. <em>Not available via the standard hotel website.</em></span>
+          </div>
+
+          <div class="btn-row">
+            <a class="btn" href="https://tinyurl.com/yncr2z8m" target="_blank" rel="noopener">
+              Book Room Block Online
+            </a>
+            <a class="btn btn-outline" href="tel:18005427400">
+              Call (800) 542-7400 • Mention "Mammen/Gorin Wedding"
+            </a>
+            <a class="btn btn-outline" href="https://maps.google.com/?q=2303+Shelter+Island+Dr,+San+Diego,+CA+92106" target="_blank" rel="noopener">
+              Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-kicker">Good to Know</div>
+          <h2>Hotel Policies &amp; Onsite Details</h2>
+          <ul class="info-list">
+            <li><strong>Check-In &amp; Check-Out:</strong> Check-in is at <strong>4:00 PM</strong>; check-out is at <strong>11:00 AM</strong>.</li>
+            <li><strong>Parking Onsite:</strong> Dedicated parking is available right on the property. Overnight guest parking is <strong>$25 per vehicle/day</strong> (subject to change).</li>
+            <li><strong>Humphreys Pass Fee:</strong> <strong>$20 daily fee</strong> covering high-speed Wi-Fi plus discounts on dining, entertainment, and marina activities.</li>
+            <li><strong>Cancellation Policy:</strong> <strong>48-hour cancellation policy</strong> applies to room block reservations (minimum stay requirements may apply).</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Travel & Airport Tips -->
+      <section class="tips-grid">
+        <div class="tip-box">
+          <h3>✈️ Flying Into San Diego (SAN)</h3>
+          <p>
+            San Diego International Airport (SAN) is only <strong>3.5 miles (8–12 minutes)</strong> from Humphreys Half Moon Inn—an easy, inexpensive Uber/Lyft or taxi ride straight onto Shelter Island.
+          </p>
+        </div>
+        <div class="tip-box">
+          <h3>🚗 Driving &amp; Onsite Parking</h3>
+          <p>
+            Renting a car is great if you want to explore La Jolla, Torrey Pines, or North County. Plenty of parking is available onsite at Humphreys for both overnight and event guests.
+          </p>
+        </div>
+        <div class="tip-box">
+          <h3>☀️ Mid-October Weather</h3>
+          <p>
+            Expect sunny coastal afternoons in the low-to-mid 70s and breezy marina evenings dipping into the low 60s—bring a light jacket or wrap for after sunset.
+          </p>
+        </div>
+        <div class="tip-box">
+          <h3>🚶 Walkable Shelter Island</h3>
+          <p>
+            The 1.5-mile waterfront promenade outside the hotel connects marina views, shoreline parks, and classic bayfront restaurants within a short stroll.
+          </p>
+        </div>
+      </section>
+
+      <!-- Interactive Map & Curated Guide -->
+      <section>
+        <div class="guide-header">
+          <div class="section-kicker">Rachael &amp; Jesse's Curated List</div>
+          <h2>San Diego Food, Beaches &amp; Things to Do</h2>
+          <p>
+            Filter by category or click any pin on the map to see our personal favorites—from legendary California burritos and OB wings to coastal hikes and beaches.
+          </p>
+        </div>
+
+        <div class="controls-bar">
+          <div class="filter-group" id="category-filters">
+            <button class="chip active" data-filter="all">All Spots</button>
+            <button class="chip" data-filter="venue">Venue &amp; Hotel</button>
+            <button class="chip" data-filter="food">Food &amp; Eats</button>
+            <button class="chip" data-filter="drinks">Coffee &amp; Drinks</button>
+            <button class="chip" data-filter="activities">Beaches &amp; Things to Do</button>
+          </div>
+
+          <div class="style-group" id="style-switcher">
+            <span class="style-label">Map Style:</span>
+            <button class="chip style-chip active" data-style="voyager">Voyager</button>
+            <button class="chip style-chip" data-style="dark_all">Dark Matter</button>
+            <button class="chip style-chip" data-style="light_all">Positron</button>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <div id="sd-map"></div>
+        </div>
+
+        <div class="places-grid" id="places-grid"></div>
+      </section>
+    </div>
+
+    <section class="more-links" aria-labelledby="links-heading">
+      <div class="section-head">
+        <div class="section-kicker">Everything You Need</div>
+        <h2 id="links-heading">Quick Links</h2>
+      </div>
+      <div class="links-grid">
+        <a class="link-card" href="/">
+          <span class="link-emoji" aria-hidden="true">💍</span>
+          <span class="link-text"><span class="link-title">Home</span><span class="link-desc">Back to the main page</span></span>
+          <span class="link-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="link-card" href="/schedule-of-events/">
+          <span class="link-emoji" aria-hidden="true">🗓️</span>
+          <span class="link-text"><span class="link-title">Schedule of Events</span><span class="link-desc">What’s happening and when</span></span>
+          <span class="link-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="link-card" href="/about-us/">
+          <span class="link-emoji" aria-hidden="true">💑</span>
+          <span class="link-text"><span class="link-title">About Us</span><span class="link-desc">Our story</span></span>
+          <span class="link-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="link-card" href="/our-people/">
+          <span class="link-emoji" aria-hidden="true">👯</span>
+          <span class="link-text"><span class="link-title">Our People</span><span class="link-desc">Meet the wedding party</span></span>
+          <span class="link-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="link-card" href="/what-to-wear/">
+          <span class="link-emoji" aria-hidden="true">👗</span>
+          <span class="link-text"><span class="link-title">What to Wear</span><span class="link-desc">Dress code &amp; attire</span></span>
+          <span class="link-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="link-card" href="/registry/">
+          <span class="link-emoji" aria-hidden="true">🎁</span>
+          <span class="link-text"><span class="link-title">Registry</span><span class="link-desc">Honeymoon &amp; charity registry</span></span>
+          <span class="link-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="link-card" href="/faq/">
+          <span class="link-emoji" aria-hidden="true">🙋🏻‍♀️</span>
+          <span class="link-text"><span class="link-title">FAQ</span><span class="link-desc">Answers to common questions</span></span>
+          <span class="link-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="link-card" href="/contact/">
+          <span class="link-emoji" aria-hidden="true">✉️</span>
+          <span class="link-text"><span class="link-title">Contact</span><span class="link-desc">Get in touch with us</span></span>
+          <span class="link-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    We can’t wait to celebrate with you in San Diego on <strong>Saturday, October 16, 2027</strong>!
+  </footer>
+
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const links = document.getElementById("nav-links");
+    toggle.addEventListener("click", () => {
+      const open = links.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+  </script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="/assets/stay.js"></script>
+</body>
+</html>

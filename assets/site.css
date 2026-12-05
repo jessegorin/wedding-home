@@ -1202,3 +1202,27 @@ footer strong { color: var(--gold-light); }
 @media (max-width: 600px) {
   .outfit .o-tag { font-size: 0.6rem; letter-spacing: 0.04em; }
 }
+
+/* ---------- Registry ---------- */
+.gift-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 18px;
+}
+.gift-grid.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.gift-card { display: flex; flex-direction: column; }
+.gift-card p { color: var(--text-muted); margin-bottom: 20px; }
+.gift-card .btn { margin-top: auto; width: 100%; }
+.gift-emoji { font-size: 2rem; line-height: 1; margin-bottom: 12px; }
+.custom-gift { margin-top: 18px; }
+.custom-gift p { color: var(--text-muted); margin-bottom: 18px; }
+.fine-print {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.fine-print strong { color: var(--gold-light); }
+
+/* ---------- Stay & Play: keep the map clear of the sticky nav ---------- */
+.stay #sd-map, .stay .map-wrapper { scroll-margin-top: 84px; }
