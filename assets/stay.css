@@ -1,0 +1,507 @@
+/* Stay & Play page (/stay-and-play/). Shared nav, hero, cards and buttons come from site.css. */
+
+.stay .venue-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+@media (max-width: 820px) {
+  .stay .venue-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stay .address-line {
+  color: var(--gold-light);
+  font-size: 0.92rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.stay .card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+
+.stay .discount-banner {
+  background: rgba(212, 175, 55, 0.11);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin: 16px 0 20px;
+}
+
+.stay .discount-banner > strong {
+  color: var(--gold-light);
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.stay .discount-banner span {
+  color: var(--text-main);
+  font-size: 0.9rem;
+  display: block;
+  padding-left: 1em;
+  text-indent: -1em;
+}
+
+.stay .discount-banner span + span {
+  margin-top: 4px;
+}
+
+.stay .discount-banner span strong {
+  color: var(--gold-light);
+}
+
+.stay .info-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.stay .info-list li {
+  background: rgba(7, 18, 38, 0.55);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.stay .info-list li strong {
+  color: var(--gold-light);
+}
+
+.stay .tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 16px;
+  margin-bottom: 34px;
+}
+
+.stay .tip-box {
+  background: rgba(15, 33, 66, 0.72);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+
+.stay .tip-box h3 {
+  font-size: 1rem;
+  color: var(--gold-light);
+  margin-bottom: 6px;
+}
+
+.stay .tip-box p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.stay .guide-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.stay .guide-header h2 {
+  font-size: clamp(1.5rem, 3.5vw, 2.1rem);
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.stay .guide-header p {
+  color: var(--text-muted);
+  max-width: 650px;
+  margin: 0 auto 18px;
+  font-size: 0.96rem;
+}
+
+.stay .controls-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.stay .filter-group, .stay .style-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.stay .style-label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold-light);
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+.stay .chip {
+  background: rgba(15, 33, 66, 0.85);
+  color: var(--text-muted);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.stay .chip:hover {
+  border-color: var(--gold-light);
+  color: #ffffff;
+}
+
+.stay .chip.active {
+  background: var(--aqua);
+  color: #05131a;
+  border-color: var(--aqua);
+  font-weight: 700;
+}
+
+.stay .chip.style-chip.active {
+  background: linear-gradient(135deg, var(--gold-light), var(--gold-mid));
+  color: #071226;
+  border-color: var(--gold-light);
+}
+
+.stay .map-wrapper {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--border-gold);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45);
+  margin-bottom: 26px;
+  position: relative;
+}
+
+.stay #sd-map {
+  width: 100%;
+  height: 440px;
+  background: #0b1b36;
+}
+
+.stay .places-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 18px;
+}
+
+.stay .place-card {
+  background: var(--navy-card);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+  cursor: pointer;
+}
+
+.stay .place-card:hover, .stay .place-card.highlighted {
+  transform: translateY(-2px);
+  border-color: var(--aqua);
+  box-shadow: 0 8px 24px rgba(0, 184, 196, 0.18);
+}
+
+.stay .place-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin-bottom: 8px;
+}
+
+.stay .place-top h3 {
+  flex: 1 1 160px;
+  min-width: 0;
+}
+
+.stay .place-badge {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(212, 175, 55, 0.16);
+  color: var(--gold-light);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  white-space: nowrap;
+}
+
+.stay .place-badge.couple-pick {
+  background: rgba(0, 184, 196, 0.18);
+  color: #6ff7ff;
+  border-color: rgba(0, 184, 196, 0.45);
+}
+
+.stay .place-card {
+  position: relative;
+}
+
+.stay .place-card.is-pick, .stay .place-card.is-local {
+  padding-top: 40px;
+}
+
+.stay .place-card.is-pick {
+  border-color: rgba(0, 184, 196, 0.4);
+}
+
+.stay .pick-tab {
+  position: absolute;
+  top: 0;
+  right: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #05131a;
+  background: var(--aqua);
+  padding: 5px 11px 6px;
+  border-radius: 0 0 9px 9px;
+  box-shadow: 0 4px 12px rgba(0, 184, 196, 0.3);
+  white-space: nowrap;
+}
+
+.stay .pick-tab.local-tab {
+  color: #071226;
+  background: linear-gradient(135deg, var(--gold-light), var(--gold-mid));
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.28);
+}
+
+.stay .place-card h3 {
+  font-size: 1.12rem;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.stay .place-meta {
+  font-size: 0.82rem;
+  color: var(--gold-light);
+  margin-bottom: 10px;
+}
+
+.stay .place-desc {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.stay .place-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.stay .place-btn {
+  font-size: 0.8rem;
+  padding: 8px 13px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  background: var(--aqua);
+  color: #05131a;
+  transition: background 0.15s ease;
+}
+
+.stay .place-btn:hover {
+  background: var(--aqua-hover);
+}
+
+.stay .place-btn.secondary {
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--gold-light);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.stay .place-btn.secondary:hover {
+  background: rgba(212, 175, 55, 0.18);
+}
+
+.leaflet-popup-content-wrapper {
+  background: #0d1f3c;
+  color: #f4f6fa;
+  border: 1px solid #d4af37;
+  border-radius: 12px;
+}
+
+.leaflet-popup-tip {
+  background: #0d1f3c;
+}
+
+.stay .popup-title {
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: #f7e29c;
+  margin-bottom: 4px;
+}
+
+.stay .popup-cat {
+  font-size: 0.76rem;
+  color: #6ff7ff;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.stay .popup-desc {
+  font-size: 0.84rem;
+  color: #d6e0f0;
+  margin-bottom: 8px;
+  line-height: 1.45;
+}
+
+.stay .popup-link {
+  display: inline-block;
+  color: #00b8c4;
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-decoration: none;
+}
+
+.stay .popup-link:hover {
+  text-decoration: underline;
+}
+
+@media (hover: none) {
+  .stay .btn:hover, .stay .place-card:hover {
+    transform: none;
+  }
+  .stay .place-card:hover:not(.highlighted) {
+    border-color: rgba(212, 175, 55, 0.28);
+    box-shadow: none;
+  }
+  .stay .place-card.is-pick:hover:not(.highlighted) {
+    border-color: rgba(0, 184, 196, 0.4);
+  }
+}
+
+@media (max-width: 820px) {
+  .stay #sd-map {
+    height: 380px;
+  }
+}
+
+@media (max-width: 600px) {
+  .stay .venue-grid {
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+  .stay .discount-banner {
+    padding: 14px;
+    margin: 14px 0 18px;
+  }
+  .stay .info-list {
+    gap: 10px;
+  }
+  .stay .tips-grid {
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+  .stay .tip-box {
+    padding: 16px;
+  }
+  .stay .guide-header h2 {
+    line-height: 1.25;
+  }
+  .stay .guide-header p {
+    font-size: 0.92rem;
+  }
+  .stay .controls-bar {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 14px;
+  }
+  .stay .filter-group {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin: 0 -16px;
+    padding: 2px 16px 6px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: 16px;
+  }
+  .stay .filter-group::-webkit-scrollbar {
+    display: none;
+  }
+  .stay .filter-group .chip {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+  }
+  .stay .chip {
+    min-height: 40px;
+    padding: 8px 14px;
+  }
+  .stay .style-label {
+    width: 100%;
+    margin: 0;
+  }
+  .stay .style-group .style-chip {
+    flex: 1 1 0;
+    padding: 8px 6px;
+    font-size: 0.8rem;
+  }
+  .stay .map-wrapper {
+    border-radius: 14px;
+    margin-bottom: 20px;
+  }
+  .stay #sd-map {
+    height: 320px;
+  }
+  .stay .places-grid {
+    gap: 14px;
+  }
+  .stay .place-card {
+    padding: 18px 16px;
+  }
+  .stay .place-card.is-pick, .stay .place-card.is-local {
+    padding-top: 38px;
+  }
+  .stay .pick-tab {
+    right: 14px;
+  }
+  .stay .place-badge {
+    white-space: normal;
+  }
+  .stay .place-actions {
+    gap: 8px;
+  }
+  .stay .place-btn {
+    flex: 1 1 0;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 0.85rem;
+  }
+  .leaflet-popup-content {
+    margin: 12px 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .stay .style-group .style-chip {
+    font-size: 0.74rem;
+  }
+}
