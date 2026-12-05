@@ -8,4 +8,6 @@ Rachael & Jesse's wedding website, served by GitHub Pages at https://www.jessean
 - `assets/stay.css`, `assets/stay.js`: Stay & Play map and places list (edit the `PLACES` array in `stay.js` to add or change spots)
 - Root `*.html` and `p/*.html`: redirects from the old Notion URLs
 
-The old subdomains things-to-do. and registry.jesseandrach2027.com are Cloudflare redirects to `/stay-and-play/` and `/registry/`; their repos (jessegorin/wedding-website2, jessegorin/wedding-website) are archived.
+The old things-to-do. and registry. subdomains were removed (DNS deleted); their repos (jessegorin/wedding-website2, jessegorin/wedding-website) are archived.
+
+`www` is proxied through Cloudflare (orange cloud) with a per-host configuration rule setting SSL to Full, because GitHub never issued a Pages certificate for the custom domain and the origin serves the `*.github.io` cert. Do not switch the zone back to Full (strict) for www, or it will return 526.
