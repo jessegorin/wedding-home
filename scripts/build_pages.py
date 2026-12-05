@@ -116,6 +116,7 @@ def page(slug, active, title, description, cover, emoji, heading, lede, body, wi
 
   <footer>
     We can’t wait to celebrate with you in San Diego on <strong>Saturday, October 16, 2027</strong>!
+    <span class="built-by">Built by JNG</span>
   </footer>
 
 {SCRIPT}{script_extra}
@@ -183,7 +184,7 @@ page(
           <h2>Why San Diego</h2>
           <p>Why we chose San Diego for our venue: we love the beach, the water, the sunshine, and the laid-back energy.</p>
           <div class="callout aqua" style="margin-top: 16px">
-            We’re so excited and honored to celebrate with you in several ways: an engagement-party weekend 🦀, Welcome Drinks with a cultural mehndi night theme 🇮🇳, and, to round it out, a banger of a wedding party 💃🏽🕺🏽
+            We’re so excited and honored to celebrate with you in two ways: Welcome Drinks with a cultural mehndi night theme 🇮🇳 and, to round it out, a banger of a wedding party 💃🏽🕺🏽
           </div>
         </div>
       </div>""",
@@ -276,7 +277,7 @@ page(
         <div class="card prose">
           <h2>What is Mendhi?</h2>
           <p>The theme of the night is Mendhi.</p>
-          <p>Mehndi or mehendi is a form of temporary skin decoration using a paste created with henna. In the West, mehndi is commonly known as henna tattoo, although it is not a permanent tattoo. Mehndi is a popular form of body art in South Asia and resembles similar traditions of henna as body art found in North Africa, East Africa and the Middle East. There are many different names for mehndi across the languages of South Asia.</p>
+          <p><span class="hl">Mehndi or mehendi</span> is a form of temporary skin decoration using a paste created with henna. In the West, mehndi is commonly known as henna tattoo, although it is not a permanent tattoo. Mehndi is a popular form of body art in South Asia and resembles similar traditions of henna as body art found in North Africa, East Africa and the Middle East. There are many different names for mehndi across the languages of South Asia.</p>
           <p>For those who are unaware and/or need a refresher - Rachael is super proud to be Indian. We want to honor that heritage with Welcome Drinks and Apps that are focused on Mendhi, a traditional Indian tradition where henna is offered and applied. Not required, but we will have a Henna station set up for those who are interested.</p>
           <div class="callout" style="margin-top: 16px"><em>We encourage you to dress in Indian Culture clothing - but it is no means mandatory. Suggestions are below of how you can strut your stuff, Mendhi style.</em></div>
         </div>
@@ -410,6 +411,10 @@ page(
         <details class="faq-item" open>
           <summary>What should I wear?</summary>
           <div class="faq-answer">See: <a class="inline-link" href="/what-to-wear/">What to Wear</a>.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Will there be physical invitations? How do I RSVP?</summary>
+          <div class="faq-answer">Yes! Physical invitations will be mailed out. RSVP collection is still TBD, and the details will be included on your invitation.</div>
         </details>
         <details class="faq-item">
           <summary>Are kids invited?</summary>
