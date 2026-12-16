@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#071226" />
+  <title>RSVP — Rachael &amp; Jesse • October 16, 2027</title>
+  <meta name="description" content="RSVP for Rachael & Jesse's wedding — Saturday, October 16, 2027 at Humphreys Half Moon Inn, San Diego." />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <style>
+    .rsvp-form { display: grid; gap: 20px; text-align: left; }
+    .rsvp-form label { display: block; font-weight: 700; color: var(--gold-light); margin-bottom: 6px; }
+    .rsvp-form .hint { font-size: 0.9rem; color: var(--text-muted); margin-top: 4px; }
+    .rsvp-form input[type="text"],
+    .rsvp-form input[type="email"],
+    .rsvp-form input[type="number"],
+    .rsvp-form select,
+    .rsvp-form textarea {
+      width: 100%; padding: 12px 14px; border-radius: 10px;
+      border: 1px solid var(--border-gold);
+      background: rgba(7, 18, 38, 0.72); color: var(--text-main);
+      font-size: 1rem;
+    }
+    .rsvp-form input:focus, .rsvp-form select:focus, .rsvp-form textarea:focus {
+      outline: 2px solid var(--aqua); outline-offset: 1px;
+    }
+    .radio-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .radio-row label {
+      display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+      padding: 10px 16px; border: 1px solid var(--border-gold); border-radius: 999px;
+      color: var(--text-main); font-weight: 600; margin-bottom: 0;
+    }
+    .meal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    @media (max-width: 560px) { .meal-grid { grid-template-columns: 1fr; } }
+    .form-status { min-height: 1.5em; font-weight: 700; }
+    .form-status.error { color: #ff9d9d; }
+    .form-status.success { color: var(--aqua); }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main">
+    <div class="nav-inner">
+      <a class="brand" href="/">R &amp; J • 10.16.27</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/about-us/">About Us</a></li>
+        <li><a href="/schedule-of-events/">Schedule</a></li>
+        <li><a href="/our-people/">Our People</a></li>
+        <li><a href="/stay-and-play/">Stay &amp; Play</a></li>
+        <li><a href="/what-to-wear/">What to Wear</a></li>
+        <li><a href="/registry/">Registry</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/rsvp/" aria-current="page">RSVP</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="page-emoji" aria-hidden="true">💌</div>
+    <span class="tag">Rachael &amp; Jesse • 10.16.27</span>
+    <h1>RSVP</h1>
+    <p class="lede">Saturday, October 16, 2027 • Humphreys Half Moon Inn, San Diego</p>
+  </header>
+
+  <main class="container">
+    <div class="page-body">
+      <section class="card">
+        <div class="section-kicker">Kindly Respond</div>
+        <h2>Will you join us?</h2>
+        <p>Please respond by <strong>Saturday, September 25, 2027</strong>. One response per household is perfect — just tell us how many of you are coming and what everyone would like to eat.</p>
+
+        <form class="rsvp-form" id="rsvp-form" novalidate>
+          <div>
+            <label for="invite-code">Invitation code</label>
+            <input type="text" id="invite-code" name="inviteCode" required placeholder="The code on your invitation" autocapitalize="characters" />
+            <p class="hint">You'll find this on your invitation.</p>
+            <div class="btn-row" style="margin-top:10px">
+              <button class="btn btn-outline" type="button" id="lookup-btn">Find my invitation</button>
+            </div>
+            <p class="hint" id="household-greeting" role="status" aria-live="polite"></p>
+          </div>
+
+          <div id="rsvp-details" class="hidden" style="display:grid;gap:20px">
+          <div>
+            <label for="name">Your name(s)</label>
+            <input type="text" id="name" name="name" autocomplete="name" required placeholder="e.g. Alex &amp; Jordan Smith" />
+          </div>
+
+          <div>
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" required placeholder="you@example.com" />
+            <p class="hint">We'll only use this for wedding updates.</p>
+          </div>
+
+          <fieldset>
+            <label>Will you be attending?</label>
+            <div class="radio-row">
+              <label><input type="radio" name="attending" value="Yes" required /> Joyfully accepts 🎉</label>
+              <label><input type="radio" name="attending" value="No" /> Regretfully declines</label>
+            </div>
+          </fieldset>
+
+          <div id="attending-fields" class="hidden">
+            <div>
+              <label for="guest-count">How many guests total (including you)?</label>
+              <input type="number" id="guest-count" name="guestCount" min="1" max="10" step="1" value="1" />
+            </div>
+
+            <div style="margin-top:20px">
+              <label>Meal choices</label>
+              <p class="hint">How many of each? The total should match your guest count.</p>
+              <div class="meal-grid">
+                <div>
+                  <label for="meal-beef">🥩 Beef</label>
+                  <input type="number" id="meal-beef" name="mealBeef" min="0" max="10" step="1" value="0" />
+                </div>
+                <div>
+                  <label for="meal-fish">🐟 Fish</label>
+                  <input type="number" id="meal-fish" name="mealFish" min="0" max="10" step="1" value="0" />
+                </div>
+                <div>
+                  <label for="meal-veg">🥗 Vegetarian</label>
+                  <input type="number" id="meal-veg" name="mealVeg" min="0" max="10" step="1" value="0" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          </div><!-- /#rsvp-details -->
+
+          <!-- Honeypot spam trap: leave hidden, bots fill it in -->
+          <div class="hidden" aria-hidden="true">
+            <label for="website">Website</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
+          <div class="btn-row hidden" id="submit-row">
+            <button class="btn" type="submit" id="submit-btn">Send RSVP</button>
+          </div>
+        </form>
+
+        <div id="thank-you" class="hidden">
+          <h2>Thank you! 💍</h2>
+          <p id="thank-you-message">Your RSVP is in. We can't wait to celebrate with you!</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    // 1) Paste your Google Apps Script web app URL here (see SETUP.md).
+    var RSVP_ENDPOINT = "https://script.google.com/macros/s/AKfycbwewtgHuPeonuwdAe8YcxCQnXcDrqIluU3SzW6nZDGblqpLS6JrZK5iQyHOSPKSRIdjJQ/exec";
+
+    var form = document.getElementById("rsvp-form");
+    var status = document.getElementById("form-status");
+    var attendingFields = document.getElementById("attending-fields");
+    var submitBtn = document.getElementById("submit-btn");
+    var maxGuests = null;
+
+    document.getElementById("lookup-btn").addEventListener("click", function () {
+      var code = document.getElementById("invite-code").value.trim();
+      var greeting = document.getElementById("household-greeting");
+      setStatus("", "");
+      if (!code) { greeting.textContent = "Enter the code from your invitation first."; return; }
+      if (RSVP_ENDPOINT.indexOf("PASTE_YOUR") === 0) {
+        greeting.textContent = "RSVP form isn't connected yet — please text or email us instead."; return;
+      }
+      greeting.textContent = "Looking up your invitation…";
+      fetch(RSVP_ENDPOINT + "?code=" + encodeURIComponent(code))
+        .then(function (res) { return res.json(); })
+        .then(function (data) {
+          if (!data.ok) { greeting.textContent = data.error; return; }
+          maxGuests = data.maxGuests;
+          var nameInput = document.getElementById("name");
+          if (!nameInput.value) nameInput.value = data.household;
+          var countInput = document.getElementById("guest-count");
+          countInput.max = maxGuests;
+          if (parseInt(countInput.value, 10) > maxGuests) countInput.value = maxGuests;
+          greeting.textContent = "Welcome, " + data.household + "! Your invitation is for up to " +
+            maxGuests + (maxGuests === 1 ? " guest." : " guests.") +
+            (data.alreadyResponded ? " We already have an RSVP from you — submitting again will update it." : "");
+          document.getElementById("rsvp-details").classList.remove("hidden");
+          document.getElementById("submit-row").classList.remove("hidden");
+        })
+        .catch(function () {
+          greeting.textContent = "Hmm, that didn't go through. Please try again, or text/email us your RSVP.";
+        });
+    });
+
+    function attendingValue() {
+      var checked = form.querySelector('input[name="attending"]:checked');
+      return checked ? checked.value : "";
+    }
+
+    form.addEventListener("change", function (e) {
+      if (e.target.name === "attending") {
+        attendingFields.classList.toggle("hidden", attendingValue() !== "Yes");
+      }
+    });
+
+    function setStatus(message, kind) {
+      status.textContent = message;
+      status.className = "form-status" + (kind ? " " + kind : "");
+    }
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      setStatus("", "");
+
+      var inviteCode = document.getElementById("invite-code").value.trim();
+      var name = document.getElementById("name").value.trim();
+      var email = document.getElementById("email").value.trim();
+      var attending = attendingValue();
+
+      if (!inviteCode) return setStatus("Please add the invitation code from your invitation.", "error");
+      if (!name) return setStatus("Please add your name.", "error");
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return setStatus("Please add a valid email address.", "error");
+      if (!attending) return setStatus("Please let us know if you can make it.", "error");
+
+      var guestCount = 0, mealBeef = 0, mealFish = 0, mealVeg = 0;
+      if (attending === "Yes") {
+        guestCount = parseInt(document.getElementById("guest-count").value, 10) || 0;
+        mealBeef = parseInt(document.getElementById("meal-beef").value, 10) || 0;
+        mealFish = parseInt(document.getElementById("meal-fish").value, 10) || 0;
+        mealVeg = parseInt(document.getElementById("meal-veg").value, 10) || 0;
+        if (guestCount < 1) return setStatus("Guest count needs to be at least 1.", "error");
+        if (maxGuests !== null && guestCount > maxGuests) {
+          return setStatus("Your invitation is for up to " + maxGuests + " guests. Please adjust, or contact us if something's off.", "error");
+        }
+        if (mealBeef + mealFish + mealVeg !== guestCount) {
+          return setStatus("Meal choices add up to " + (mealBeef + mealFish + mealVeg) +
+            ", but guest count is " + guestCount + ". Please make them match.", "error");
+        }
+      }
+
+      if (RSVP_ENDPOINT.indexOf("PASTE_YOUR") === 0) {
+        return setStatus("RSVP form isn't connected yet — please text or email us instead.", "error");
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending…";
+
+      fetch(RSVP_ENDPOINT, {
+        method: "POST",
+        // text/plain avoids a CORS preflight, which Apps Script can't answer.
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({
+          inviteCode: inviteCode,
+          name: name,
+          email: email,
+          attending: attending,
+          guestCount: guestCount,
+          mealBeef: mealBeef,
+          mealFish: mealFish,
+          mealVeg: mealVeg,
+          website: document.getElementById("website").value
+        })
+      })
+      .then(function (res) { return res.json(); })
+      .then(function (data) {
+        if (!data.ok) { setStatus(data.error || "Something went wrong.", "error");
+          submitBtn.disabled = false; submitBtn.textContent = "Send RSVP"; return; }
+        form.classList.add("hidden");
+        document.getElementById("thank-you-message").textContent = attending === "Yes"
+          ? "Your RSVP is in for " + guestCount + (guestCount === 1 ? " guest" : " guests") + ". We can't wait to celebrate with you!"
+          : "Thanks for letting us know — you'll be missed!";
+        document.getElementById("thank-you").classList.remove("hidden");
+      })
+      .catch(function () {
+        setStatus("Hmm, that didn't go through. Please try again, or text/email us your RSVP.", "error");
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Send RSVP";
+      });
+    });
+
+    // Mobile nav toggle (same pattern as the rest of the site)
+    var toggle = document.querySelector(".nav-toggle");
+    var links = document.getElementById("nav-links");
+    if (toggle && links) {
+      toggle.addEventListener("click", function () {
+        var open = links.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    }
+  </script>
+</body>
+</html>
