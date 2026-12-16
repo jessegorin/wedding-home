@@ -17,6 +17,7 @@ NAV = [
     ("wear", "What to Wear", "/what-to-wear/"),
     ("registry", "Registry", "/registry/"),
     ("faq", "FAQ", "/faq/"),
+    ("rsvp", "RSVP", "/rsvp/"),
     ("contact", "Contact", "/contact/"),
 ]
 
@@ -29,6 +30,7 @@ LINKS = [
     ("wear", "👗", "What to Wear", "Dress code &amp; attire", "/what-to-wear/", False),
     ("registry", "🎁", "Registry", "Honeymoon &amp; charity registry", "/registry/", False),
     ("faq", "🙋🏻‍♀️", "FAQ", "Answers to common questions", "/faq/", False),
+    ("rsvp", "💌", "RSVP", "Let us know if you can make it", "/rsvp/", False),
     ("contact", "✉️", "Contact", "Get in touch with us", "/contact/", False),
 ]
 
@@ -414,7 +416,7 @@ page(
         </details>
         <details class="faq-item">
           <summary>Will there be physical invitations? How do I RSVP?</summary>
-          <div class="faq-answer">Yes! Physical invitations will be mailed out. RSVP collection is still TBD, and the details will be included on your invitation.</div>
+          <div class="faq-answer">Yes! Physical invitations will be mailed out, each with a unique invitation code. Use that code to <a class="inline-link" href="/rsvp/">RSVP here</a>.</div>
         </details>
         <details class="faq-item">
           <summary>Are kids invited?</summary>
