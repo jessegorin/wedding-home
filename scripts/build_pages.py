@@ -27,7 +27,7 @@ LINKS = [
     ("about", "💑", "About Us", "Our story", "/about-us/", False),
     ("people", "👯", "Our People", "Meet the wedding party", "/our-people/", False),
     ("wear", "👗", "What to Wear", "Dress code &amp; attire", "/what-to-wear/", False),
-    ("registry", "🎁", "Registry", "Honeymoon &amp; charity registry", "/registry/", False),
+    ("registry", "🎁", "Registry", "Home, honeymoon &amp; charity gifts", "/registry/", False),
     ("faq", "🙋🏻‍♀️", "FAQ", "Answers to common questions", "/faq/", False),
     ("contact", "✉️", "Contact", "Get in touch with us", "/contact/", False),
 ]
@@ -623,12 +623,12 @@ def charity_card(label, title, desc, href, cta):
 
 page(
     "registry", "registry", "Registry",
-    "Rachael & Jesse's honeymoon and charity registry: contribute to their Summer 2028 Mediterranean honeymoon or give to a favorite charity.",
-    "/images/photo-2.jpg", "🎁", "Honeymoon &amp; Charity Registry",
-    "Mediterranean Honeymoon • Summer 2028",
+    "Rachael & Jesse's wedding registry: shop their Williams Sonoma registry, contribute to their Summer 2028 Mediterranean honeymoon, or give to a favorite charity.",
+    "/images/photo-2.jpg", "🎁", "Our Registry",
+    "Home • Honeymoon • Charity",
     f"""      <div class="stack">
         <div class="card prose">
-          <p>Your presence at our wedding on October 16, 2027 is the greatest gift we could ask for. If you’d like to help us celebrate our Summer 2028 Mediterranean adventure—or support one of our favorite causes—choose an option below via Stripe, Venmo, or direct charity donation.</p>
+          <p>Your presence at our wedding on October 16, 2027 is the greatest gift we could ask for. If you’d like to help us set up our home, celebrate our Summer 2028 Mediterranean adventure, or support one of our favorite causes, choose an option below.</p>
         </div>
       </div>
 
@@ -644,6 +644,16 @@ page(
         <div class="btn-row">
           <a class="btn" href="https://buy.stripe.com/5kQ5kF8Z1eyxeLZ3Ggb7y03" target="_blank" rel="noopener">Give Custom Amount (Stripe)</a>
           <a class="btn btn-outline" href="https://venmo.com/u/jgorin" target="_blank" rel="noopener">Send via Venmo (@jgorin)</a>
+        </div>
+      </div>
+
+      <div class="group-head"><h2>Gifts for Our Home</h2></div>
+      <div class="card custom-gift">
+        <div class="section-kicker">Store registry</div>
+        <h2>Williams Sonoma</h2>
+        <p>Prefer to give something we can unwrap? Browse the kitchen and home pieces we’ve picked out for our life together.</p>
+        <div class="btn-row">
+          <a class="btn" href="https://www.williams-sonoma.com/registry/k6ch2tsc2c/registry-list.html" target="_blank" rel="noopener">Shop Our Registry</a>
         </div>
       </div>
 
