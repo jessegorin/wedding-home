@@ -96,6 +96,9 @@ def page(slug, active, title, description, cover, emoji, heading, lede, body, wi
   <meta name="theme-color" content="#071226" />
   <title>{title} — Rachael &amp; Jesse • October 16, 2027</title>
   <meta name="description" content="{description}" />
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="stylesheet" href="/assets/site.css" />{head_extra}
 </head>
 <body>
@@ -140,6 +143,9 @@ def redirect(path, target):
 <head>
   <meta charset="UTF-8" />
   <title>Redirecting…</title>
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="canonical" href="{target}" />
   <meta http-equiv="refresh" content="0; url={target}" />
   <script>location.replace("{target}" + location.hash);</script>
